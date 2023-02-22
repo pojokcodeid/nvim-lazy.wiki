@@ -1,5 +1,3 @@
-# Configurasi
-
 - Struktur File <br>
 
 ```
