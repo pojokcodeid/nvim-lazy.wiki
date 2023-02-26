@@ -18,14 +18,14 @@ Config Ini diperuntukan untuk kamu yang mengginginkan menggunakan Neovim tetapi 
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#ubah-dashboard">Config Dashboard</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-null-ls">Config Null-ls</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#register-lsp">Register LSP</a>
-    - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#whichkey>Config Whichkey</a>
+    - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#whichkey">Config Whichkey</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#format-on-save">Config Format On Save</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Config Autocommand</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#cutom-default-option">Config Default Option</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-key-mapping">Config Key Mappings</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-plugins">Custom Plugins</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-snippets">Custom Snippets</a>
-- Contoh Custom Plugins
+  - Contoh Custom Plugins
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#mini-animate">Mini Animate</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#json">Json</a>
     - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#markdown-preview">Markdown Preview</a>
