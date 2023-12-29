@@ -1,5 +1,5 @@
 <div align="left">
-Config Ini diperuntukan untuk kamu yang mengginginkan menggunakan Neovim tetapi tidak perlu melakukan config dari awal.<br>
+This is a config for those who want to use Neovim without having to configure it from the start.<br>
 <img src="https://github.com/pojokcodeid/nvim-lazy/blob/main/img/home.png" width="60%">
 </div>
 
