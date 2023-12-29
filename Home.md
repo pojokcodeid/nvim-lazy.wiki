@@ -4,7 +4,7 @@ This is a config for those who want to use Neovim without having to configure it
 </div>
 
 # Table of Contents
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Kebutuhan-Dasar#kebutuhan-dasar">Basic Bequirements</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Kebutuhan-Dasar#kebutuhan-dasar">Basic Requirements</a>
 - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/2.-Panduan-Install-Windows#panduan-windows">Install Guide on Windows</a>
 - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/3.-Panduan-Linux-Debian-Based#panduan-linux-debian-based">Install Guide on Linux Debian</a>
 - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/4.-Panduan-Linux-Fedora">Install Guide on Fedora</a>
