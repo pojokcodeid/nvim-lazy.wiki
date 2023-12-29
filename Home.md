@@ -3,25 +3,25 @@ This is a config for those who want to use Neovim without having to configure it
 <img src="https://github.com/pojokcodeid/nvim-lazy/blob/main/img/home.png" width="60%">
 </div>
 
-# Daftar Isi
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Kebutuhan-Dasar#kebutuhan-dasar">Kebutuhan Dasar </a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/2.-Panduan-Install-Windows#panduan-windows">Panduan Install Windows</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/3.-Panduan-Linux-Debian-Based#panduan-linux-debian-based">Panduan Install Linux Debian</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/4.-Panduan-Linux-Fedora">Panduan Instalalsi Fedora</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/5.-Panduan-Arch-Linux">Panduan Instalasi Arch Linux</a>
-- Configurasi
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#struktur-file-">Struktur File</a>
+# Table of Contents
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Kebutuhan-Dasar#kebutuhan-dasar">Basic Bequirements</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/2.-Panduan-Install-Windows#panduan-windows">Install Guide on Windows</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/3.-Panduan-Linux-Debian-Based#panduan-linux-debian-based">Install Guide on Linux Debian</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/4.-Panduan-Linux-Fedora">Install Guide on Fedora</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/5.-Panduan-Arch-Linux">Install Guide on Arch Linux</a>
+- Configuration
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#struktur-file-">File Structure</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#keymap">Key Maps</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#config-lsp">Config LSP</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#comfig-treesitter">Config Treesitter</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#ubah-dashboard">Config Dashboard</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-user-config">User Config</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Config Autocommand</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#cutom-default-option">Config Default Option</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-key-mapping">Config Key Mappings</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#config-lsp">LSP Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#comfig-treesitter">Treesitter Congfigurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#ubah-dashboard">Dashboard Configurtions</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-user-config">User Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Autocommand Configurtions</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#cutom-default-option">Default Option Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-key-mapping">Key Mappings Configurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-plugins">Custom Plugins</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-snippets">Custom Snippets</a>
-- Contoh Custom Plugins
+- Example Custom Plugins
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/7.-Contoh-Custom-Plugins#mini-animate">Mini Animate</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/7.-Contoh-Custom-Plugins#json">Json</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/7.-Contoh-Custom-Plugins#markdown-preview">Markdown Preview</a>
