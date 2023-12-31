@@ -4,16 +4,16 @@ This is a config for those who want to use Neovim without having to configure it
 </div>
 
 # Table of Contents
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Kebutuhan-Dasar#kebutuhan-dasar">Basic Requirements</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/2.-Panduan-Install-Windows#panduan-windows">Install Guide on Windows</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/3.-Panduan-Linux-Debian-Based#panduan-linux-debian-based">Install Guide on Linux Debian</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/4.-Panduan-Linux-Fedora">Install Guide on Fedora</a>
-- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/5.-Panduan-Arch-Linux">Install Guide on Arch Linux</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/1.-Basic-Requirements">Basic Requirements</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/2.-Install-Guide-on-Windows">Install Guide on Windows</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/3.-Install-Guide-On-Linux-Debian-Based">Install Guide on Linux Debian</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/4.-Install-Guide-On-Linux-Fedora">Install Guide on Fedora</a>
+- <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/5.-Install-Guide-On-Arch-Linux">Install Guide on Arch Linux</a>
 - Configuration
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#struktur-file-">File Structure</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#keymap">Key Maps</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#config-lsp">LSP Configurations</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#comfig-treesitter">Treesitter Congfigurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#file-structure-">File Structure</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#keymaps">Key Maps</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#config-lsp">LSP Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#comfig-treesitter">Treesitter Congfigurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#ubah-dashboard">Dashboard Configurtions</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-user-config">User Configurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Autocommand Configurtions</a>
