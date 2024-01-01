@@ -14,7 +14,7 @@ This is a config for those who want to use Neovim without having to configure it
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#keymaps">Key Maps</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#lsp-configuration">LSP Configurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#comfig-treesitter">Treesitter Congfigurations</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#ubah-dashboard">Dashboard Configurtions</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#change-dashboard">Dashboard Configurtions</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-user-config">User Configurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Autocommand Configurtions</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#cutom-default-option">Default Option Configurations</a>
