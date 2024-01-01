@@ -16,11 +16,11 @@ This is a config for those who want to use Neovim without having to configure it
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#comfig-treesitter">Treesitter Congfigurations</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#change-dashboard">Dashboard Configurtions</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#custom-user-config">Custom User Config</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-autocommand">Autocommand Configurtions</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#cutom-default-option">Default Option Configurations</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-key-mapping">Key Mappings Configurations</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-plugins">Custom Plugins</a>
-  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurasi#custom-snippets">Custom Snippets</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#custom-autocommand">Autocommand Configurtions</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#cutom-default-option">Default Option Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#custom-key-mapping">Key Mappings Configurations</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#custom-plugins">Custom Plugins</a>
+  - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/6.-Configurations#custom-snippets">Custom Snippets</a>
 - Example Custom Plugins
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/7.-Contoh-Custom-Plugins#mini-animate">Mini Animate</a>
   - <a href="https://github.com/pojokcodeid/nvim-lazy/wiki/7.-Contoh-Custom-Plugins#json">Json</a>
